@@ -18,6 +18,22 @@ import {
 } from "./storage";
 
 const PER_PAGE = 12;
+const hasLocalCatalog = () => {
+  try {
+    return localStorage.getItem("humcer_games") !== null;
+  } catch {
+    return false;
+  }
+};
+
+const hasLocalEvents = () => {
+  try {
+    return localStorage.getItem("humcer_events") !== null;
+  } catch {
+    return false;
+  }
+};
+
 const STATUS_LABELS = {
   obtenido: "Obtenido",
   completado: "Completado",
@@ -181,6 +197,7 @@ function GameCard({ game, index, failed, isAdmin, onEdit, onImageError }) {
 export default function App() {
   const [games, setGames] = useState(() => loadStoredGames(GAMES.map((game) => ({ ...game }))));
   const [events, setEvents] = useState(loadEvents);
+  const [catalogReady, setCatalogReady] = useState(() => hasLocalCatalog() && hasLocalEvents());
   const [view, setView] = useState("catalog");
   const [isAdmin, setIsAdmin] = useState(loadSession);
   const [adminName, setAdminName] = useState(() => loadSession() ? (loadAdmin()?.username || "Administrador") : "");
@@ -214,15 +231,17 @@ export default function App() {
   failedCoversRef.current = failedCovers;
 
   useEffect(() => {
+    if (!catalogReady) return;
     saveStoredGames(games);
-  }, [games]);
+  }, [catalogReady, games]);
 
   useEffect(() => {
+    if (!catalogReady) return;
     saveEvents(events);
-  }, [events]);
+  }, [catalogReady, events]);
 
   useEffect(() => {
-    if (!githubConfig) return undefined;
+    if (!githubConfig || !catalogReady) return undefined;
     setSyncStatus("Guardando en GitHub…");
     const timeout = window.setTimeout(async () => {
       try {
@@ -233,7 +252,7 @@ export default function App() {
       }
     }, 900);
     return () => window.clearTimeout(timeout);
-  }, [events, games, githubConfig]);
+  }, [catalogReady, events, games, githubConfig]);
 
   useEffect(() => {
     try {
@@ -244,7 +263,9 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    if (localStorage.getItem("humcer_games") !== null) return;
+    const needsGames = !hasLocalCatalog();
+    const needsEvents = !hasLocalEvents();
+    if (!needsGames && !needsEvents) return undefined;
     let cancelled = false;
     fetch(`${import.meta.env.BASE_URL}data/catalog.json`)
       .then((response) => {
@@ -252,11 +273,19 @@ export default function App() {
         return response.json();
       })
       .then((catalog) => {
-        if (cancelled || !Array.isArray(catalog.games)) return;
-        setGames(catalog.games);
-        setEvents(Array.isArray(catalog.events) ? catalog.events : []);
+        if (!Array.isArray(catalog.games) || !Array.isArray(catalog.events)) {
+          throw new Error("El catálogo publicado tiene un formato no válido.");
+        }
+        if (cancelled) return;
+        if (needsGames) setGames(catalog.games);
+        if (needsEvents) setEvents(catalog.events);
+        setCatalogReady(true);
       })
-      .catch((error) => console.warn(error.message));
+      .catch((error) => {
+        if (cancelled) return;
+        console.warn(error.message);
+        setCatalogReady(true);
+      });
     return () => {
       cancelled = true;
     };
@@ -447,7 +476,7 @@ export default function App() {
     const calendarGames = calendarCoverKey
       ? calendarCoverKey.split("|").map((name) => currentGames.find((game) => game.name === name)).filter(Boolean)
       : [];
-    const targets = [...visibleGames, ...calendarGames]
+    const targets = [...calendarGames, ...visibleGames]
       .filter((game, index, items) => items.findIndex((item) => item.name === game.name) === index)
       .filter((game) => !game.img && !COVERS[game.name])
       .slice(0, 12);

@@ -24,6 +24,7 @@ export default function AdminModal({ onClose, onLogin }) {
     try {
       const passwordHash = await hashPassword(password);
       if (!admin) {
+        if (!username.trim()) throw new Error("La identificación es obligatoria.");
         if (password.length < 8) throw new Error("La contraseña debe tener al menos 8 caracteres.");
         if (password !== confirmPassword) throw new Error("Las contraseñas no coinciden.");
         const newAdmin = { username: username.trim(), passwordHash };
