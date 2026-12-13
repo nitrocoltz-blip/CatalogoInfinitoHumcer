@@ -129,7 +129,7 @@ h1 b{filter:drop-shadow(0 0 22px rgba(0,217,255,.35))}
 .pill[aria-pressed="true"]:hover{background:linear-gradient(180deg,var(--gold),var(--gold2))}
 .count{margin:0 0 16px;color:var(--muted);font-weight:600;font-size:1.05rem;min-height:1.2em}
 
-.card{transition:transform .2s ease,filter .2s ease}
+.card{transition:transform .2s ease,filter .2s ease;content-visibility:auto;contain-intrinsic-size:300px 250px}
 .card:hover{transform:translateY(-6px);filter:drop-shadow(0 12px 18px rgba(255,199,44,.28))}
 .inner{background:linear-gradient(160deg,#fff 0,#ecebf4 100%)}
 .inner img{transition:transform .35s ease}

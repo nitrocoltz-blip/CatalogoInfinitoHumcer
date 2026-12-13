@@ -1,0 +1,2518 @@
+{
+  "games": [
+    {
+      "name": "A Webbing Journey",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Afterbeat (Project Arrhythmia)",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Airship Kingdoms Adrift",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Alan Wake",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Alex Kidd in Miracle World DX",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Alice: Madness Returns",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Amazing Frog?",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Amnesia: Rebirth",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Among Us",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Are You Smarter Than A 5th Grader",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "ARK: Survival Evolved",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Balatro",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "BAM",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Barony",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "BattleBlock Theater",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Beat Saber",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Beyond: Two Souls",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Big Walk",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Black Desert",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Black Mesa",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Blasphemous",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Bloons TD 6",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Borderlands 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Botany Manor",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Brotato",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Buckshot Roulette",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Car Tuning Simulator",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Card Shark",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Caribbean Crashers",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Castle Crashers",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Celeste",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Changed",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Chessarama",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Constance",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Content Warning",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Cookie Clicker",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Coromon",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Counter-Strike",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Counter-Strike 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Counter-Strike: Condition Zero",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Counter-Strike: Condition Zero Deleted Scenes",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Counter-Strike: Source",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Cube Escape: Paradox",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Cult of the Lamb",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Cuphead",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Danganronpa 2: Goodbye Despair",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Danganronpa Another Episode: Ultra Despair Girls",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Danganronpa V3: Killing Harmony",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Danganronpa: Trigger Happy Havoc",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Dark Sector",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Day of Defeat",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Day of Defeat: Source",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Days Gone",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "DDNet",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Dead by Daylight",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Dead Cells",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Dead Island Definitive Edition",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Dead Island Retro Revenge",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Dead Island Riptide Definitive Edition",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Deathmatch Classic",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Deceive Inc",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Deep Rock Galactic",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Deep Rock Galactic: Rogue Core",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "DELTARUNE",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Deponia",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Detroit: Become Human",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Devil May Cry 4 Special Edition",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Devil May Cry 5",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Devil May Cry HD Collection",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Dicey Dungeons",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Dispatch",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "DmC Devil May Cry",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Do Not Feed the Monkeys",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Doki Doki Literature Club Plus!",
+      "platform": "Steam",
+      "status": "completado",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Don't Starve Together",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "DOOM",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "DOOM Eternal",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Doomed to Hell",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Doors - Paradox",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Drift86",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Drop Duchy",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Duck Game",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Eastern Exorcist",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "ELDEN RING",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Elite Dangerous",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "ENDER LILIES: Quietus of the Knights",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Escape Room - The Sick Colleague",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Escape Simulator",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Escape the Backrooms",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Fallout 3 - Game of the Year Edition",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Fallout 4",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Fallout 76",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Fallout Shelter",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Fallout: New Vegas",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Fantasy General II",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Field of Glory II: Medieval",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Fireboy & Watergirl: Elements",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Fireboy & Watergirl: Fairy Tales",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Five Nights at Freddy's: Into the Pit",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Five Nights at Freddy's: Security Breach",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Gang Beasts",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Garry's Mod",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Geometry Dash",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Gloomhaven",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Goat Simulator",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Goat Simulator 3",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Goat Simulator: Remastered",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Golden Light",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Golf With Your Friends",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Grand Theft Auto IV: The Complete Edition",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Gravity Circuit",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Hades",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Hades II",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Half-Life",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Half-Life 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Half-Life 2: Deathmatch",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Half-Life Deathmatch: Source",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Half-Life: Blue Shift",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Half-Life: Opposing Force",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Half-Life: Source",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Halo: The Master Chief Collection",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Happy Wheels",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Haunt the House: Terrortown",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Hello Neighbor",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "High On Life",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Hogwarts Legacy",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Hollow Knight",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Hollow Knight: Silksong",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Horizon Forbidden West Complete Edition",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Hotline Miami",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Hotline Miami 2: Wrong Number",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "House Flipper",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Hue",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Human Fall Flat",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "I Am Bread",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Injustice: Gods Among Us Ultimate Edition",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Inscryption",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "INSIDE",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Jennifer Wilde: Unlikely Revolutionaries",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Jurassic World Evolution",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Just Die Already",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Just Shapes & Beats",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "KeyWe",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Killing Floor 2",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Kindergarten",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Kirby and the Forgotten Land",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Kirby Star Allies",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Kirby's Return to Dream Land Deluxe",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Left 4 Dead",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Left 4 Dead 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "LEGO Batman 2: DC Super Heroes",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "LEGO Batman 3: Beyond Gotham",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "LEGO Harry Potter Collection",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "LEGO Indiana Jones: The Original Adventures",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "LEGO Jurassic World",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "LEGO MARVEL's Avengers",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Let's Build a Zoo",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Liberte",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Life is Strange Remastered",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Life is Strange: Before the Storm",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Little Nightmares",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Little Nightmares Enhanced Edition",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Little Nightmares II",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Loop Hero",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Lorelai",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Lost Potato",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Magic: The Gathering Arena",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Maneater",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Manifold Garden",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Marvel's Spider-Man Remastered",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Marvel's Spider-Man: Miles Morales",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Metro 2033 Redux",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Metro: Last Light Complete Edition",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Mewgenics",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Moonlighter",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Mortal Kombat 1",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Mortal Kombat 11",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Mortal Kombat X",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Mortal Shell",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Mouthwashing",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Move or Die",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Muck",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "MultiVersus",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Muse Dash",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "MY HERO ULTRA RUMBLE",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Necesse",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "NEEDY GIRL OVERDOSE",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "NEKOPARA Vol. 0",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "New Super Mario Bros. U Deluxe",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Niche - a genetics survival game",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "NineHells",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Nocturnal",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Noita",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "OMORI",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "One-armed robber",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "OneShot",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Outer Wilds",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Outlast",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Overcooked",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Palworld",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Papers, Please",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Party Hard",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Party Hard 2",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "PAYDAY 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Persona 3 Reload",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Persona 4 Golden",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Persona 5 Royal",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Phasmophobia",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Pizza Tower",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Plague Inc: Evolved",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Planet Zoo",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Plants vs. Zombies: Game of the Year",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Plants vs. Zombies: Garden Warfare",
+      "platform": "EA",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Plants vs. Zombies: Garden Warfare 2",
+      "platform": "EA",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Plants vs. Zombies: La Batalla de Neighborville",
+      "platform": "EA",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Plastic Rebellion",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Please, Don't Touch Anything",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Pokémon Legends: Arceus",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Pokémon Púrpura",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Poly Bridge",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Portal",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Portal 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "POSTAL",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "PRAGMATA",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Project Playtime",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Project Zomboid",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Purple Place - Classic Games",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Quaver",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Rain World",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil 3",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil 3 Nemesis (1999)",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil 4",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil 4 (2005)",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil 5",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil 6",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil 7 Biohazard",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "RESIDENT EVIL RESISTANCE",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil Revelations 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Resident Evil Village",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Ricochet",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "RiMS Racing",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Rise of the Tomb Raider",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Risk of Rain 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "ROBOBEAT",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Rock of Ages",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Rock of Ages 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Rock of Ages 3: Make & Break",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "RUSSIAPHOBIA",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Sackboy: Una aventura a lo grande",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Sally Face - Episode One",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Scribblenauts Unlimited",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "SEGA Mega Drive & Genesis Classics",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Session: Skate Sim",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Shovel Knight: Treasure Trove",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "SILENT HILL 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Sky: Niños de la Luz",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "SkyDrift Infinity",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Slime Rancher",
+      "platform": "Steam",
+      "status": "completado",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Slime Rancher 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "SMITE",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "SMITE 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "SOMA",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Sonic Forces",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Sonic Mania",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Sons Of The Forest",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Soulstice",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "South Park: The Stick of Truth",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Space Gladiators",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Space Grunts: Chrono Shard",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Splatoon 3",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Spore",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Star Birds",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Star Stuff",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Stardew Valley",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Steelrising",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "STEINS;GATE",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "STEINS;GATE 0",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Stick Fight: The Game",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Stream Avatars",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Subnautica",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Subnautica: Below Zero",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Suicide Squad: Kill the Justice League",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Super Mario Bros. Wonder",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Super Mario Galaxy",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Super Mario Galaxy 2",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Super Meat Boy",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Super Meat Boy Forever",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Super Slime Arena",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Supermarket Together",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Tabletop Simulator",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Tasty Blue",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Tasty Planet",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Tattletail",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Team Fortress Classic",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Teardown",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "TEKKEN 7",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Terraria",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "That's not my Neighbor",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Binding of Isaac: Rebirth",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Bridge",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Cat Lady",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Forest",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Henry Stickmin Collection",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Lab",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Last of Us Part II Remastered",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Legend of Zelda: Skyward Sword HD",
+      "platform": "Nintendo Switch",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The LEGO NINJAGO Movie Video Game",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Outlast Trials",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Sandbox",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Sims 4",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Walking Dead",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "The Walking Dead: The Telltale Definitive Series",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Thief Simulator",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "tModLoader",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "To The Rescue",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Totally Accurate Battle Simulator",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Transformice",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Trek to Yomi",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Troublemaker",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Tu madre",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Twin Shot Deluxe",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "UBERMOSH",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "UBERMOSH BLACK",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "UBERMOSH OMEGA",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "UBERMOSH SANTICIDE",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "UBERMOSH Vol3",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "UBERMOSH Vol5",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "UBERMOSH Vol7",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "UBERMOSH WRAITH",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Ultimate Chicken Horse",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Ultimate Zombie Defense",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Undertale",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Until Then",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Vampire Survivors",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Vampire: The Masquerade - Reckoning of New York",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Viscera Cleanup Detail",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Viscera Cleanup Detail: Santa's Rampage",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Viscera Cleanup Detail: Shadow Warrior",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "VRChat",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "WAKFU",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "War Hospital",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Warframe",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Warhammer: Vermintide 2",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Weird West: Definitive Edition",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Who's Your Daddy?!",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Windowkill",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Wobbledogs",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "World of Goo",
+      "platform": "Steam",
+      "status": "porconseguir",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "World of Warships",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "WorldBox - God Simulator",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Yuppie Psycho",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Zombie Army 4 Dead War",
+      "platform": "Epic Games",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Zuma Deluxe",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    },
+    {
+      "name": "Zuma's Revenge",
+      "platform": "Steam",
+      "status": "obtenido",
+      "img": "",
+      "url": ""
+    }
+  ],
+  "events": []
+}
